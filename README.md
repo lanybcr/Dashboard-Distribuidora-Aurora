@@ -4,11 +4,13 @@
 
 Controle e análise dos recebimentos do 1º semestre de 2026 da Distribuidora Aurora Ltda.
 
+> **Os dados são fictícios.** A Distribuidora Aurora, os clientes e os valores foram inventados para este projeto de portfólio.
+
 ## Conteúdo
 
 - **`Painel_Aurora.html`** — dashboard interativo standalone (abre direto no navegador, sem servidor): 5 KPIs, 4 gráficos com filtro cruzado por Região e Categoria, e uma aba de Insights com a leitura executiva do semestre.
 
-A planilha de trabalho (`Controle_Recebimentos.xlsx`) e os comprovantes originais não estão neste repositório por conterem dados financeiros sensíveis de clientes.
+A planilha de trabalho (`Controle_Recebimentos.xlsx`) não está neste repositório.
 
 ## Resumo do semestre
 
